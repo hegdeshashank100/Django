@@ -1,0 +1,266 @@
+{% extends 'navbar.html' %}
+{% block title %}Home{% endblock %}
+{%block body%}
+<div class="container-fluid px-0 py-0">
+    <div id="carouselExampleControls" class="carousel slide"
+        data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://picsum.photos/id/1018/1200/500"
+                    class="d-block w-100" alt="Random Image 1">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://picsum.photos/id/1015/1200/500"
+                    class="d-block w-100" alt="Random Image 2">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://picsum.photos/id/1019/1200/500"
+                    class="d-block w-100" alt="Random Image 3">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+</div>
+
+<div class="album bg-light pt-3 pb-5">
+    <div class="container px-4">
+        <h1 class="text-center">Welcome to Our Gallery</h1>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+            <!-- Card 1 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1018/600/400"
+                        class="card-img-top" alt="Mountain">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Explore beautiful mountain landscapes and
+                            breathtaking natural scenery.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">9 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1015/600/400"
+                        class="card-img-top" alt="Nature">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Discover amazing natural destinations and peaceful
+                            surroundings.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">12 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1019/600/400"
+                        class="card-img-top" alt="Landscape">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Enjoy stunning landscapes captured from beautiful
+                            locations.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">15 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1039/600/400"
+                        class="card-img-top" alt="Forest">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Experience the beauty of forests and untouched
+                            wilderness.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">20 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1043/600/400"
+                        class="card-img-top" alt="Nature view">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Explore beautiful places and capture unforgettable
+                            memories.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">25 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1050/600/400"
+                        class="card-img-top" alt="Travel">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Discover exciting travel destinations around the
+                            world.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">30 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/106/600/400"
+                        class="card-img-top" alt="Photography">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Beautiful photography showcasing the wonders of
+                            nature.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">35 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1074/600/400"
+                        class="card-img-top" alt="Landscape">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Enjoy amazing views and explore the beauty of our
+                            planet.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">40 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="https://picsum.photos/id/1084/600/400"
+                        class="card-img-top" alt="Nature">
+                    <div class="card-body">
+                        <p class="card-text">
+                            Experience incredible scenery and beautiful
+                            photography.
+                        </p>
+                        <div
+                            class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group">
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">View</button>
+                                <button
+                                    class="btn btn-sm btn-outline-secondary">Edit</button>
+                            </div>
+                            <small class="text-muted">45 mins</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+{%endblock%}

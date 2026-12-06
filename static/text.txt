@@ -1,0 +1,1 @@
+this is a static file anybody can acces this file through browser
